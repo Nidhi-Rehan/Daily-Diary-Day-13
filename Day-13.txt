@@ -1,0 +1,41 @@
+Date: 25th July 2025
+📘 Topic: Creating Multi-Page Website & Internal Linking
+⏰ Duration: 1 Hour
+
+⸻
+
+✅ What I Learned Today:
+
+📌 Multi-Page Websites:
+	•	A website usually consists of multiple HTML files (e.g., index.html, about.html, contact.html).
+	•	Navigation between these pages is done using internal linking.
+
+📌 Internal Links using <a> tag:
+
+<a href="about.html">About</a>
+What I Practiced:
+	•	Created a 3-page website: Home, About, and Contact.
+	•	Linked all pages using navigation menus.
+	•	Styled pages using one external CSS file (style.css).
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="about.html">About</a> |
+  <a href="contact.html">Contact</a>
+</nav>
+
+New Tags or Concepts I Learned:
+	•	Internal navigation using <a href="page.html">
+	•	Website folder structure and organization
+	•	Linking the same CSS file across multiple pages
+
+⸻
+
+😌 My Reflection:
+
+Today’s learning helped me feel like a real web developer! Creating multiple linked pages made my website feel more complete and professional. It was a great experience organizing files properly and reusing a single CSS file for all pages. Navigation links worked smoothly, and I feel confident to expand this into a bigger project.
+
+⸻
+
+🎯 Next Day Goal:
+	•	Add images and media to all pages
+	•	Learn to optimize and manage relative paths to resources
