@@ -1,4 +1,4 @@
-Date: 25th July 2025
+Date: 8 July 2025
 📘 Topic: Creating Multi-Page Website & Internal Linking
 ⏰ Duration: 1 Hour
 
@@ -38,4 +38,5 @@ Today’s learning helped me feel like a real web developer! Creating multiple l
 
 🎯 Next Day Goal:
 	•	Add images and media to all pages
+
 	•	Learn to optimize and manage relative paths to resources
